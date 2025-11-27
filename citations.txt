@@ -1,0 +1,10 @@
+1.Starter code provided by Mr.Aiello
+2.Prompter code provided by Mr.Aiello
+3.Data and data sets acquired from Kaggle and converted into google sheet
+4.Chatgpt to help with debugging
+- to help find errors in options choice, helped me correct it by helping me fix the
+unclosed string literal
+-Resolved NumberFormatException errors caused by parsing numbers with commas and large values in my streams txt file.
+-Corrected constructor parameter issues between String and int types.
+-Clarified usage of for-each loops (e.g., for (String s : SongNames)) for iterating through arrays.
+-Explained handling of large numeric values (streams) and suggested shortening or converting to millions.
